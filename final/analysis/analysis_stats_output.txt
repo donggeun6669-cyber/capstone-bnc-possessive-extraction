@@ -1,0 +1,63 @@
+N = 443 {"'s": 287, 'of': 156}
+  Animacy  's  of  표본 비율  가중 비율
+    Human 268  84   0.76   0.81
+   Animal  10  10   0.50   0.57
+    Group   6  10   0.38   0.44
+Inanimate   3  52   0.05   0.07
+Animacy {'chi2': np.float64(111.88), 'df': 3, 'p': np.float64(4.318619393254221e-24), 'cramer_v': np.float64(0.5), 'min_expected': np.float64(5.6)}
+Identifiability  's  of  표본 비율  가중 비율
+         Proper 171  46   0.79   0.83
+            Def  75  65   0.54   0.60
+          Indef  17  26   0.40   0.46
+        Generic  24  19   0.56   0.62
+Identifiability {'chi2': np.float64(39.94), 'df': 3, 'p': np.float64(1.0981032142826812e-08), 'cramer_v': np.float64(0.3), 'min_expected': np.float64(15.1)}
+    Class  's  of  표본 비율  가중 비율
+  Kinship  64  50   0.56   0.63
+     Body 180  80   0.69   0.75
+Alienable  43  26   0.62   0.68
+Class {'chi2': np.float64(6.17), 'df': 2, 'p': np.float64(0.04571426722645633), 'cramer_v': np.float64(0.12), 'min_expected': np.float64(24.3)}
+Relation  's  of  표본 비율  가중 비율
+    Poss 283  98   0.74   0.79
+    Part   1  50   0.02   0.03
+    Attr   3   8   0.27   0.33
+[Human only] Class {'chi2': np.float64(22.61), 'df': 2, 'p': np.float64(1.2332041440543834e-05), 'cramer_v': np.float64(0.25), 'min_expected': np.float64(10.5)}
+[Human only] Identifiability {'chi2': np.float64(19.26), 'df': 3, 'p': np.float64(0.00024184483328997704), 'cramer_v': np.float64(0.23), 'min_expected': np.float64(6.7)}
+                                                    OR  CI_low  CI_high             p
+Intercept                                         0.07    0.02     0.24  4.752077e-05
+C(Animacy, Treatment('Inanimate'))[T.Animal]     38.17    7.90   184.47  5.861024e-06
+C(Animacy, Treatment('Inanimate'))[T.Group]      16.14    3.13    83.29  8.943183e-04
+C(Animacy, Treatment('Inanimate'))[T.Human]      97.39   27.47   345.33  1.339794e-12
+C(Identifiability, Treatment('Def'))[T.Generic]   0.44    0.18     1.04  6.164360e-02
+C(Identifiability, Treatment('Def'))[T.Indef]     0.23    0.10     0.54  7.547277e-04
+C(Identifiability, Treatment('Def'))[T.Proper]    1.33    0.72     2.46  3.561922e-01
+C(Class, Treatment('Alienable'))[T.Body]          0.93    0.40     2.15  8.648943e-01
+C(Class, Treatment('Alienable'))[T.Kinship]       0.22    0.09     0.51  5.045784e-04
+pseudo R2 0.287 AIC 427.8 LR p 1.4067691603283612e-31 accuracy 0.79
+drop Animacy 112.87 3 2.644621332704512e-24
+drop Identifiability 22.37 3 5.472426438163232e-05
+drop Class 30.62 2 2.241591624946913e-07
+Construction      's  of
+Lemma Sense             
+face  Body        55  14
+      Figurative   0   2
+      Idiom        0  35
+      Surface      0   6
+head  Body        27   6
+      Leader       0  17
+      Other        1   5
+      Top          1   8
+      Unit         0   5
+Construction  's  of
+Animacy             
+Animal         3   3
+Group          1   1
+Human         76  16
+Body: Human vs NonHuman Fisher SignificanceResult(statistic=np.float64(3.1666666666666665), pvalue=np.float64(0.1030313691298393))
+Construction     's  of
+Identifiability        
+Def              22   4
+Generic           4   2
+Indef             6   6
+Proper           44   4
+Body·Human 식별가능성 {'chi2': np.float64(12.76), 'df': 3, 'p': np.float64(0.005192486144959796), 'cramer_v': np.float64(0.37), 'min_expected': np.float64(1.0)}
+Body·Human Proper vs 나머지 Fisher SignificanceResult(statistic=np.float64(0.24242424242424243), pvalue=np.float64(0.02602196975228183))

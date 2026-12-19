@@ -65,3 +65,16 @@ python3 src/main.py
 
 - Haspelmath, M. (2008a). Frequency vs. iconicity in explaining grammatical asymmetries. *Cognitive Linguistics*, 19(1), 1–33.
 - Haspelmath, M. (2017). Explaining alienability contrasts in adpossessive constructions: Predictability vs. iconicity. *Zeitschrift für Sprachwissenschaft*, 36(2), 193–231.
+
+## 기말과제 (`final/`)
+
+인공지능과 영어학 캡스톤 기말과제의 분석 코드. 연구 주제는 소유자의 생물성 · 식별가능성 · 명사 부류가 's / of 선택에 미치는 영향이다. 분석 설계와 판정 기준은 정동근이 정했고, 코드는 Claude Code(Claude Opus 5.5)가 작성했다.
+
+| 폴더 | 내용 |
+|---|---|
+| [`final/colab/`](final/colab/) | 코랩 노트북 2개 (① 통계 분석, ② BERT · PCA). `실행됨/`은 실행 결과가 든 사본 |
+| [`final/analysis/`](final/analysis/) | 통계 분석 · 그림 · BERT 임베딩과 PCA 스크립트, 결과 |
+| [`final/labeling_work/`](final/labeling_work/) | AI 1차 판정과 점검에 쓴 스크립트, 판정 결과(JSON) |
+| [`final/build_dataset.py`](final/build_dataset.py) | 중간과제 추출 조건으로 용례를 모아 분석용 엑셀을 만드는 스크립트 |
+
+BNC 문장이 든 파일(판정 묶음, face · head 182문장 CSV)은 재배포하지 않으려고 넣지 않았다. 노트북은 리포트에 첨부한 라벨링 엑셀(`기말_소유구문_데이터_labeling.xlsx`)을 올려서 실행한다.

@@ -3,3 +3,10 @@ output/
 results/
 __pycache__/
 .DS_Store
+
+# 기말: BNC 문장이 든 파일은 올리지 않는다 (BNC 재배포 금지)
+final/labeling_work/batch/
+final/labeling_work/pilot50.json
+final/analysis/bert/face_head_182.csv
+final/analysis/bert/pca_face.csv
+final/analysis/bert/pca_head.csv
