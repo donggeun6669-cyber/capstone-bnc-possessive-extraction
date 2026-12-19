@@ -66,6 +66,7 @@ for drop in ["Animacy", "Identifiability", "Class"]:
 x = pd.read_excel(P, sheet_name="face_head_182")
 print(pd.crosstab([x.Lemma, x.Sense], x.Construction))
 b = x[x.Sense == "Body"]
+b = b[b.Animacy.notna()]  # 2026-12-20 바로잡음: 생물성 라벨이 빈 줄(소유 관계가 아닌 줄)은 검정에서 뺀다. 전에는 NonHuman으로 세어졌다.
 print(pd.crosstab(b.Animacy, b.Construction))
 t = pd.crosstab(np.where(b.Animacy == "Human", "Human", "NonHuman"), b.Construction)
 print("Body: Human vs NonHuman Fisher", fisher_exact(t.values))

@@ -29,7 +29,7 @@ for _, r in d.iterrows():
     vecs.append(h[idx].mean(0).numpy())
 X = np.vstack(vecs)
 np.save("embeddings_182.npy", X)
-d["Animacy"] = d["Animacy"].fillna("Excluded")
+# 2026-12-20 바로잡음: 생물성 라벨이 빈 줄을 "Excluded" 묶음으로 넣지 않고, 생물성 비교에서 뺀다 (아래 Animacy 기준)
 res = {}
 for lemma in ["face", "head"]:
     m = (d.Lemma == lemma).values

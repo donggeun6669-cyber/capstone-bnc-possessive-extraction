@@ -7,7 +7,7 @@
   ],
   "silhouette_Sense": 0.223,
   "silhouette_Construction": 0.25,
-  "silhouette_Animacy": 0.169,
+  "silhouette_Animacy": 0.174,
   "silhouette_Construction_in_Body": 0.19,
   "n_Body": 69
  },
@@ -17,9 +17,9 @@
    0.115,
    0.069
   ],
-  "silhouette_Sense": 0.096,
+  "silhouette_Sense": 0.1,
   "silhouette_Construction": 0.097,
-  "silhouette_Animacy": -0.019,
+  "silhouette_Animacy": -0.03,
   "silhouette_Construction_in_Body": 0.09,
   "n_Body": 33
  }

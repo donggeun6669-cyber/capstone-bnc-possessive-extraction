@@ -78,3 +78,9 @@ python3 src/main.py
 | [`final/build_dataset.py`](final/build_dataset.py) | 중간과제 추출 조건으로 용례를 모아 분석용 엑셀을 만드는 스크립트 |
 
 BNC 문장이 든 파일(판정 묶음, face · head 182문장 CSV)은 재배포하지 않으려고 넣지 않았다. 노트북은 리포트에 첨부한 라벨링 엑셀(`기말_소유구문_데이터_labeling.xlsx`)을 올려서 실행한다.
+BERT 노트북에 넣는 `face_head_182.csv`는 [`final/analysis/bert/make_face_head_182.py`](final/analysis/bert/make_face_head_182.py)로 라벨링 엑셀과 추출 엑셀에서 만든다. `실행됨/` 노트북에서는 BNC 문장이 보이는 미리보기 출력 하나를 뺐다.
+
+**2026-12-20 바로잡음.** 두 곳을 고치고 다시 실행했다.
+- 몸 뜻 face · head에서 사람 대 비사람 Fisher 검정: 생물성 라벨이 빈 2줄(소유 관계가 아닌 줄)이 '비사람'으로 세어져 있었다. 이 줄을 빼자 OR 3.17 · p = .10이 OR 4.75 · p = .049로 바뀌었다.
+- BERT 생물성 비교: 라벨이 빈 줄을 'Excluded' 묶음으로 넣던 것을 빼고 계산했다(face 74줄 · head 40줄). 실루엣 face 0.174 · head −0.030, Pillai face 0.561 · head 0.661.
+- 뜻 라벨 1칸: O0145 *head of the formation*을 판정 기준대로 Leader에서 Top으로 고쳤다.

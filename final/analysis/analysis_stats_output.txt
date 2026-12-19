@@ -4,7 +4,7 @@ N = 443 {"'s": 287, 'of': 156}
    Animal  10  10   0.50   0.57
     Group   6  10   0.38   0.44
 Inanimate   3  52   0.05   0.07
-Animacy {'chi2': np.float64(111.88), 'df': 3, 'p': np.float64(4.318619393254221e-24), 'cramer_v': np.float64(0.5), 'min_expected': np.float64(5.6)}
+Animacy {'chi2': np.float64(111.88), 'df': 3, 'p': np.float64(4.3186193932542196e-24), 'cramer_v': np.float64(0.5), 'min_expected': np.float64(5.6)}
 Identifiability  's  of  표본 비율  가중 비율
          Proper 171  46   0.79   0.83
             Def  75  65   0.54   0.60
@@ -32,10 +32,10 @@ C(Identifiability, Treatment('Def'))[T.Indef]     0.23    0.10     0.54  7.54727
 C(Identifiability, Treatment('Def'))[T.Proper]    1.33    0.72     2.46  3.561922e-01
 C(Class, Treatment('Alienable'))[T.Body]          0.93    0.40     2.15  8.648943e-01
 C(Class, Treatment('Alienable'))[T.Kinship]       0.22    0.09     0.51  5.045784e-04
-pseudo R2 0.287 AIC 427.8 LR p 1.4067691603283612e-31 accuracy 0.79
+pseudo R2 0.287 AIC 427.8 LR p 1.4067691603283616e-31 accuracy 0.79
 drop Animacy 112.87 3 2.644621332704512e-24
-drop Identifiability 22.37 3 5.472426438163232e-05
-drop Class 30.62 2 2.241591624946913e-07
+drop Identifiability 22.37 3 5.472426438163536e-05
+drop Class 30.62 2 2.2415916249469725e-07
 Construction      's  of
 Lemma Sense             
 face  Body        55  14
@@ -43,21 +43,21 @@ face  Body        55  14
       Idiom        0  35
       Surface      0   6
 head  Body        27   6
-      Leader       0  17
+      Leader       0  16
       Other        1   5
-      Top          1   8
+      Top          1   9
       Unit         0   5
 Construction  's  of
 Animacy             
 Animal         3   3
 Group          1   1
 Human         76  16
-Body: Human vs NonHuman Fisher SignificanceResult(statistic=np.float64(3.1666666666666665), pvalue=np.float64(0.1030313691298393))
+Body: Human vs NonHuman Fisher SignificanceResult(statistic=np.float64(4.75), pvalue=np.float64(0.04871554350217613))
 Construction     's  of
 Identifiability        
 Def              22   4
 Generic           4   2
 Indef             6   6
 Proper           44   4
-Body·Human 식별가능성 {'chi2': np.float64(12.76), 'df': 3, 'p': np.float64(0.005192486144959796), 'cramer_v': np.float64(0.37), 'min_expected': np.float64(1.0)}
+Body·Human 식별가능성 {'chi2': np.float64(12.76), 'df': 3, 'p': np.float64(0.005192486144959793), 'cramer_v': np.float64(0.37), 'min_expected': np.float64(1.0)}
 Body·Human Proper vs 나머지 Fisher SignificanceResult(statistic=np.float64(0.24242424242424243), pvalue=np.float64(0.02602196975228183))
