@@ -84,3 +84,5 @@ BERT 노트북에 넣는 `face_head_182.csv`는 [`final/analysis/bert/make_face_
 - 몸 뜻 face · head에서 사람 대 비사람 Fisher 검정: 생물성 라벨이 빈 2줄(소유 관계가 아닌 줄)이 '비사람'으로 세어져 있었다. 이 줄을 빼자 OR 3.17 · p = .10이 OR 4.75 · p = .049로 바뀌었다.
 - BERT 생물성 비교: 라벨이 빈 줄을 'Excluded' 묶음으로 넣던 것을 빼고 계산했다(face 74줄 · head 40줄). 실루엣 face 0.174 · head −0.030, Pillai face 0.561 · head 0.661.
 - 뜻 라벨 1칸: O0145 *head of the formation*을 판정 기준대로 Leader에서 Top으로 고쳤다.
+
+**2026-12-20 추가.** BERT 노트북에 「9. 축 해석」을 넣었다. 12주차 수업 방식대로 PC1 · PC2를 순위에 따라 삼등분해 3×3 영역별 뜻을 세고, 축 양 끝 문장을 읽고, head와 heads의 PC2를 Mann–Whitney 검정으로 비교한다. `실행됨/` 사본에서는 이 칸의 BNC 문장 조각 출력도 뺐다.
